@@ -1,0 +1,71 @@
+.navbar-header {
+    display: flex;
+    height: 64px;
+    width: 100%;
+    align-items: center;
+    padding: 0 24px;
+    background-color: #ffffff;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.navbar-logo-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--primary-blue);
+}
+
+.navbar-nav .navbar-logo-icon {
+    font-size: 28px;
+    fill : var(--primary-blue);
+}
+
+.navbar-logo-text {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.navbar-nav .nav-buttons {
+    display: flex;
+}
+
+.navbar-nav ul {
+    display: flex;
+    width: 100%;
+    gap: 24px;
+    justify-content: center;
+}
+
+.navbar-nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 40px;
+    border-radius: 1000px;
+    color: var(--text-light-gray);
+    text-decoration: none;
+    transition: color 200ms ease-in-out, background-color 200ms ease-in-out;
+}
+
+div.nav-buttons .navbar-nav-item:hover .navbar-nav-icon {
+    fill: var(--primary-blue);
+    border-radius: 1000px;
+}
+
+div.nav-buttons .navbar-nav-item:hover{
+    background-color: var(--hover-bg);
+}
+.navbar-nav-icon {
+    font-size: 28px;
+}
